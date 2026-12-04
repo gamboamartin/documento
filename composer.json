@@ -30,7 +30,7 @@
     "ext-intl": "*",
     "ext-zip": "*",
     "ext-calendar": "*",
-    "phpmailer/phpmailer": "^6.3",
+    "phpmailer/phpmailer": "^6.3 || ^7.4",
     "ext-gd": "*",
     "ext-exif": "*",
     "chillerlan/php-qrcode": "^4.3",
